@@ -7,9 +7,9 @@
 	<meta name="color-scheme" content="dark">
 	<title>Eltruism — Premium ElvUI Plugin &amp; Profiles for World of Warcraft</title>
 	<meta name="description"
-		content="Eltruism is an ElvUI plugin for World of Warcraft featuring handcrafted DPS/Tank, Healer &amp; Thin profiles, signature gradients, Custom Glow Engine, Rectangle Minimap &amp; Button Bar, Blizzard Damage Meter skin, Hold to Cast fix, dynamic nameplates, Cooldown Pulse &amp; TTS alerts, and addon integrations.">
+		content="Eltruism is an ElvUI plugin for World of Warcraft featuring handcrafted DPS/Tank, Healer &amp; Thin profiles, signature gradients, Custom Glow Engine, Cooldown Manager borders &amp; shadows, overhauled Waypoints with quest steps, Rectangle Minimap &amp; Location gradient, Blizzard Damage Meter skin with 25+ icon packs, Hold to Cast fix, Loss of Control announce, and deep addon integrations.">
 	<meta name="keywords"
-		content="ElvUI, Eltruism, Eltreum, World of Warcraft, WoW AddOn, WoW UI, Healer Profile, DPS Profile, Thin Profile, Nameplates, Gradients, Custom Glow, Rectangle Minimap, Damage Meter, Hold to Cast, CurseForge, Wago">
+		content="ElvUI, Eltruism, Eltreum, World of Warcraft, WoW AddOn, WoW UI, Midnight, WoW Forever, Healer Profile, DPS Profile, Thin Profile, Nameplates, Gradients, Custom Glow, Cooldown Manager, Waypoints, Rectangle Minimap, Damage Meter, Hold to Cast, CurseForge, Wago">
 	<meta name="author" content="Eltreum">
 	<link rel="canonical" href="https://eltruism.com/">
 
@@ -17,7 +17,7 @@
 	<meta property="og:url" content="https://eltruism.com/">
 	<meta property="og:title" content="Eltruism — Premium ElvUI Plugin &amp; Profiles for World of Warcraft">
 	<meta property="og:description"
-		content="Handcrafted DPS/Tank, Healer &amp; Thin profiles, signature gradients, Custom Glow Engine, Rectangle Minimap &amp; Button Bar, Blizzard Damage Meter skin, Hold to Cast fix, dynamic nameplates, and deep addon integrations.">
+		content="Handcrafted DPS/Tank, Healer &amp; Thin profiles, signature gradients, Custom Glow Engine, Cooldown Manager borders &amp; shadows, overhauled Waypoints, Rectangle Minimap, Blizzard Damage Meter skin, Hold to Cast fix, and engine-wide combat performance.">
 	<meta property="og:image" content="https://eltruism.com/PagePreview1.webp">
 	<meta property="og:image:width" content="640">
 	<meta property="og:image:height" content="360">
@@ -26,7 +26,7 @@
 	<meta name="twitter:url" content="https://eltruism.com/">
 	<meta name="twitter:title" content="Eltruism — Premium ElvUI Plugin &amp; Profiles">
 	<meta name="twitter:description"
-		content="Handcrafted DPS/Tank, Healer &amp; Thin profiles, signature gradients, Custom Glow Engine, Rectangle Minimap, Damage Meter skin, Hold to Cast fix, dynamic nameplates, and deep addon integrations.">
+		content="Handcrafted DPS/Tank, Healer &amp; Thin profiles, signature gradients, Cooldown Manager borders &amp; shadows, overhauled Waypoints, Rectangle Minimap, Damage Meter skin, Hold to Cast fix, and deep addon integrations.">
 	<meta name="twitter:image" content="https://eltruism.com/PagePreview1.webp">
 
 	<meta name="theme-color" content="#0c0d10">
@@ -39,6 +39,7 @@
 </head>
 
 <body>
+	<div class="bg-grid" aria-hidden="true"></div>
 	<div class="bg-glow bg-glow-1" aria-hidden="true"></div>
 	<div class="bg-glow bg-glow-2" aria-hidden="true"></div>
 
@@ -75,7 +76,7 @@
 		<header class="hero-section">
 			<div class="hero-badge">
 				<span class="badge-dot" aria-hidden="true"></span>
-				<span>ElvUI Plugin &amp; Complete Interface Suite</span>
+				<span>ElvUI Plugin &amp; Ready for all game versions</span>
 			</div>
 
 			<div class="hero-logo-wrap">
@@ -91,27 +92,34 @@
 			</h1>
 
 			<p class="hero-subtext">
-				Tested and optimized for 16:9 displays across 1080p, 1440p, 4K, and Ultrawide. Featuring dedicated DPS/Tank,
-				Healer, and Thin profiles, custom glows, rectangle minimap &amp; button bar, Blizzard Damage Meter skin,
-				Hold to Cast fix, dynamic nameplates, and 1-click addon setups.
+				Tested and optimized for 16:9 displays across 1080p, 1440p, 4K, and Ultrawide. Featuring dedicated
+				DPS/Tank, Healer, and Thin profiles, Cooldown Manager borders &amp; shadows, overhauled
+				Waypoints, Rectangle Minimap, Blizzard Damage Meter skin with 25+ icon packs, Hold to Cast fix, and
+				1-click addon setups.
 			</p>
 
 			<div class="hero-pills" role="list">
 				<div class="pill" role="listitem">
-					<span class="pill-icon" aria-hidden="true">⚡</span>
+					<svg class="pill-svg" viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" fill="none"
+						stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+						<path d="M13 2 3 14h9l-1 8 10-12h-9l1-8z" />
+					</svg>
 					<span>Requires ElvUI</span>
 				</div>
 				<div class="pill" role="listitem">
-					<span class="pill-icon" aria-hidden="true">⚔️</span>
+					<svg class="pill-svg" viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" fill="none"
+						stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+						<rect x="3" y="3" width="18" height="18" rx="2" />
+						<path d="M3 9h18M9 21V9" />
+					</svg>
 					<span>DPS/Tank, Healer &amp; Thin Profiles</span>
 				</div>
 				<div class="pill" role="listitem">
-					<span class="pill-icon" aria-hidden="true">🎮</span>
-					<span>Retail, Forever, MoP, Wrath, TBC &amp; Era</span>
-				</div>
-				<div class="pill" role="listitem">
-					<span class="pill-icon" aria-hidden="true">⚙️</span>
-					<span>100% Modular &amp; Zero Bloat</span>
+					<svg class="pill-svg" viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" fill="none"
+						stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+						<path d="M12 2v4M12 18v4M4.93 4.93l2.83 2.83M16.24 16.24l2.83 2.83M2 12h4M18 12h4M4.93 19.07l2.83-2.83M16.24 7.76l2.83-2.83" />
+					</svg>
+					<span>100% Modular &amp; Lightweight</span>
 				</div>
 			</div>
 
@@ -177,6 +185,18 @@
 					<span>YouTube</span>
 				</a>
 			</div>
+
+			<div class="versions-strip" aria-label="Supported World of Warcraft versions">
+				<span class="versions-label">Supported Versions</span>
+				<ul class="versions-list">
+					<li class="version-chip">Midnight (Retail 12.2)</li>
+					<li class="version-chip">WoW Forever</li>
+					<li class="version-chip">MoP Classic</li>
+					<li class="version-chip">Wrath Titan Reforged</li>
+					<li class="version-chip">TBC Anniversary</li>
+					<li class="version-chip">Classic Era</li>
+				</ul>
+			</div>
 		</header>
 
 		<section id="previews" class="section-block">
@@ -192,7 +212,14 @@
 						<img class="gallery-thumb" src="PagePreview1.webp" alt="Eltruism DPS and Tank Profile Preview"
 							width="640" height="360" loading="lazy" decoding="async">
 						<span class="gallery-overlay" aria-hidden="true">
-							<span class="gallery-zoom-badge"><span aria-hidden="true">🔍</span> Click to inspect (4K)</span>
+							<span class="gallery-zoom-badge">
+								<svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor"
+									stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+									<circle cx="11" cy="11" r="7" />
+									<path d="m21 21-4.35-4.35M11 8v6M8 11h6" />
+								</svg>
+								<span>Inspect 4K</span>
+							</span>
 						</span>
 					</button>
 					<div class="gallery-meta">
@@ -209,7 +236,14 @@
 						<img class="gallery-thumb" src="PagePreview2.webp" alt="Eltruism Healer Profile Preview"
 							width="640" height="360" loading="lazy" decoding="async">
 						<span class="gallery-overlay" aria-hidden="true">
-							<span class="gallery-zoom-badge"><span aria-hidden="true">🔍</span> Click to inspect (4K)</span>
+							<span class="gallery-zoom-badge">
+								<svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor"
+									stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+									<circle cx="11" cy="11" r="7" />
+									<path d="m21 21-4.35-4.35M11 8v6M8 11h6" />
+								</svg>
+								<span>Inspect 4K</span>
+							</span>
 						</span>
 					</button>
 					<div class="gallery-meta">
@@ -226,13 +260,20 @@
 						<img class="gallery-thumb" src="PagePreview3.webp" alt="Eltruism Skins and Themes Preview"
 							width="640" height="360" loading="lazy" decoding="async">
 						<span class="gallery-overlay" aria-hidden="true">
-							<span class="gallery-zoom-badge"><span aria-hidden="true">🔍</span> Click to inspect (4K)</span>
+							<span class="gallery-zoom-badge">
+								<svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor"
+									stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+									<circle cx="11" cy="11" r="7" />
+									<path d="m21 21-4.35-4.35M11 8v6M8 11h6" />
+								</svg>
+								<span>Inspect 4K</span>
+							</span>
 						</span>
 					</button>
 					<div class="gallery-meta">
 						<div class="gallery-tag">Themes &amp; Skins</div>
 						<h3 class="gallery-heading">Dark &amp; Light Skins</h3>
-						<p class="gallery-desc">Modern sleek shadows, character panel enhancements, quest dialogue
+						<p class="gallery-desc">Reworked texture shadows, character panel enhancements, quest dialogue
 							restyling, transparent unitframe health, and bespoke borders.</p>
 					</div>
 				</article>
@@ -244,14 +285,21 @@
 							alt="Eltruism Nameplates and Castbars Preview" width="640" height="360" loading="lazy"
 							decoding="async">
 						<span class="gallery-overlay" aria-hidden="true">
-							<span class="gallery-zoom-badge"><span aria-hidden="true">🔍</span> Click to inspect (4K)</span>
+							<span class="gallery-zoom-badge">
+								<svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor"
+									stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+									<circle cx="11" cy="11" r="7" />
+									<path d="m21 21-4.35-4.35M11 8v6M8 11h6" />
+								</svg>
+								<span>Inspect 4K</span>
+							</span>
 						</span>
 					</button>
 					<div class="gallery-meta">
 						<div class="gallery-tag">Combat Fidelity</div>
 						<h3 class="gallery-heading">Nameplates &amp; Castbars</h3>
-						<p class="gallery-desc">Gradient nameplates with dynamic height, threat-colored borders,
-							integrated power bars, aura glows, and unified player/target castbars.</p>
+						<p class="gallery-desc">Gradient nameplates with combat-aware dynamic height, threat-colored
+							borders, integrated power bars, aura glows, and unified player/target castbars.</p>
 					</div>
 				</article>
 			</div>
@@ -261,130 +309,304 @@
 			<div class="section-header">
 				<h2 class="section-title">What Eltruism Delivers</h2>
 				<p class="section-subtitle">Engineered for competitive raiding, Mythic+, leveling, and visual
-					perfection. Every feature is modular and can be toggled to your exact preference.</p>
+					perfection. Every module is independently toggleable to your exact preference.</p>
+			</div>
+
+			<aside class="whats-new-banner" aria-label="Recent Highlights">
+				<div class="whats-new-content">
+					<div class="whats-new-title-row">
+						<span class="feature-badge-new">NEW IN 5.2.4+</span>
+						<h3 class="whats-new-heading">Major Patch 12.2, Forever &amp; Performance Update</h3>
+					</div>
+					<p class="whats-new-text">
+						Cooldown Manager borders &amp; shadows, overhauled Waypoints with tracked quest steps &amp;
+						custom icons, movable Gradient Minimap Location text, click-to-announce Loss of Control,
+						Forever swing timer hiding &amp; Group Finder icons, 25+ Damage Meter icon packs, and a
+						complete lazy-loading &amp; texture compression pass.
+					</p>
+				</div>
+				<a class="whats-new-link" href="https://github.com/eltreum0/eltruism/blob/main/Changelog.md"
+					target="_blank" rel="noopener noreferrer">
+					<span>Full Changelog ↗</span>
+				</a>
+			</aside>
+
+			<div class="feature-filters" role="group" aria-label="Filter features by category">
+				<input type="radio" name="feature-filter" id="filter-all" class="filter-input" checked>
+				<label for="filter-all" class="filter-pill">All Features</label>
+
+				<input type="radio" name="feature-filter" id="filter-new" class="filter-input">
+				<label for="filter-new" class="filter-pill filter-pill-new">
+					<span class="filter-dot" aria-hidden="true"></span>
+					<span>New &amp; Updated</span>
+				</label>
+
+				<input type="radio" name="feature-filter" id="filter-visuals" class="filter-input">
+				<label for="filter-visuals" class="filter-pill">Profiles &amp; Visuals</label>
+
+				<input type="radio" name="feature-filter" id="filter-combat" class="filter-input">
+				<label for="filter-combat" class="filter-pill">Combat &amp; HUD</label>
+
+				<input type="radio" name="feature-filter" id="filter-maps" class="filter-input">
+				<label for="filter-maps" class="filter-pill">Maps, Loot &amp; Quests</label>
+
+				<input type="radio" name="feature-filter" id="filter-tools" class="filter-input">
+				<label for="filter-tools" class="filter-pill">Performance &amp; Tools</label>
 			</div>
 
 			<div class="features-grid">
-				<article class="feature-card">
+				<article class="feature-card feature-card-highlight" data-new="true" data-cat="visuals combat">
 					<div class="feature-top">
-						<div class="feature-icon-box">
-							<span class="feature-icon" aria-hidden="true">⚔️</span>
+						<div class="feature-icon-box" aria-hidden="true">
+							<svg class="feature-svg" viewBox="0 0 24 24" width="22" height="22" fill="none"
+								stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+								<rect x="3" y="3" width="7" height="7" rx="1.5" />
+								<rect x="14" y="3" width="7" height="7" rx="1.5" />
+								<rect x="3" y="14" width="7" height="7" rx="1.5" />
+								<rect x="14" y="14" width="7" height="7" rx="1.5" />
+							</svg>
 						</div>
-						<span class="feature-category">Profiles</span>
+						<div class="feature-tags-wrap">
+							<span class="feature-badge-new">NEW</span>
+							<span class="feature-category">Borders &amp; Shadows</span>
+						</div>
+					</div>
+					<h3 class="feature-title">Cooldown Manager Styling</h3>
+					<p class="feature-text">Adds customizable <strong>Shadows</strong> and <strong>Borders</strong>
+						(with thickness and X/Y offsets) to Blizzard's Cooldown Manager for Retail Patch 12.2 and
+						Forever, plus independent toggles to disable Class/Reaction or Item Quality coloring on Tooltip
+						borders.</p>
+				</article>
+
+				<article class="feature-card feature-card-highlight" data-new="true" data-cat="maps">
+					<div class="feature-top">
+						<div class="feature-icon-box" aria-hidden="true">
+							<svg class="feature-svg" viewBox="0 0 24 24" width="22" height="22" fill="none"
+								stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+								<polygon points="3 11 22 2 13 21 11 13 3 11" />
+							</svg>
+						</div>
+						<div class="feature-tags-wrap">
+							<span class="feature-badge-new">NEW</span>
+							<span class="feature-category">Waypoints</span>
+						</div>
+					</div>
+					<h3 class="feature-title">Waypoints, Quest Steps &amp; Icons</h3>
+					<p class="feature-text">Rebuilt waypoint engine for Retail &amp; Forever with live <strong>quest
+							objective steps</strong> below tracked waypoints, <strong>custom icons</strong>, toggleable
+						distance, Time to Arrive (ETA), map pin names, max-distance hiding, and <code>/way</code>
+						coordinate commands.</p>
+				</article>
+
+				<article class="feature-card feature-card-highlight" data-new="true" data-cat="maps visuals">
+					<div class="feature-top">
+						<div class="feature-icon-box" aria-hidden="true">
+							<svg class="feature-svg" viewBox="0 0 24 24" width="22" height="22" fill="none"
+								stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+								<polygon points="1 6 1 22 8 18 16 22 23 18 23 2 16 6 8 2 1 6" />
+								<line x1="8" y1="2" x2="8" y2="18" />
+								<line x1="16" y1="6" x2="16" y2="22" />
+							</svg>
+						</div>
+						<div class="feature-tags-wrap">
+							<span class="feature-badge-updated">UPDATED</span>
+							<span class="feature-category">Minimap</span>
+						</div>
+					</div>
+					<h3 class="feature-title">Minimap Location, Rectangle &amp; Bar</h3>
+					<p class="feature-text">New ElvUI mover and <strong>Gradient Location Text</strong> (Zone, Class, or
+						Custom colors), <strong>16:9</strong> / <strong>4:3</strong> / <strong>2:1</strong> Rectangle
+						Minimap with full pin, icon, and arrow clipping, plus a skinned Minimap Button Bar with smart
+						frame layering.</p>
+				</article>
+
+				<article class="feature-card feature-card-highlight" data-new="true" data-cat="combat">
+					<div class="feature-top">
+						<div class="feature-icon-box" aria-hidden="true">
+							<svg class="feature-svg" viewBox="0 0 24 24" width="22" height="22" fill="none"
+								stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+								<path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+								<path d="M12 8v4M12 16h.01" />
+							</svg>
+						</div>
+						<div class="feature-tags-wrap">
+							<span class="feature-badge-new">NEW</span>
+							<span class="feature-category">Combat QoL</span>
+						</div>
+					</div>
+					<h3 class="feature-title">Loss of Control, Swings &amp; Auto Role</h3>
+					<p class="feature-text">Click your <strong>Loss of Control</strong> icon to announce CC in Auto,
+						Party, Raid, Say, Yell, or Emote chat; auto-hide Blizzard <strong>Main Hand, Off Hand, and
+							Ranged Swing Timers</strong> in Forever; and enable <strong>Auto Role</strong> to set your
+						group role by spec.</p>
+				</article>
+
+				<article class="feature-card feature-card-highlight" data-new="true" data-cat="visuals combat">
+					<div class="feature-top">
+						<div class="feature-icon-box" aria-hidden="true">
+							<svg class="feature-svg" viewBox="0 0 24 24" width="22" height="22" fill="none"
+								stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+								<line x1="18" y1="20" x2="18" y2="10" />
+								<line x1="12" y1="20" x2="12" y2="4" />
+								<line x1="6" y1="20" x2="6" y2="14" />
+							</svg>
+						</div>
+						<div class="feature-tags-wrap">
+							<span class="feature-badge-updated">UPDATED</span>
+							<span class="feature-category">Damage Meter</span>
+						</div>
+					</div>
+					<h3 class="feature-title">Blizzard Damage Meter &amp; 25+ Packs</h3>
+					<p class="feature-text">Styles Blizzard's native Damage Meter in Retail &amp; Forever with gradient
+						bars, shadows, mouseover header, right-chat embed with out-of-combat hiding, and <strong>25+
+							Class &amp; Spec icon packs</strong> including mMediaTag (<code>mMT</code>) styles.</p>
+				</article>
+
+				<article class="feature-card feature-card-highlight" data-new="true" data-cat="tools">
+					<div class="feature-top">
+						<div class="feature-icon-box" aria-hidden="true">
+							<svg class="feature-svg" viewBox="0 0 24 24" width="22" height="22" fill="none"
+								stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+								<path d="M13 2 3 14h9l-1 8 10-12h-9l1-8z" />
+							</svg>
+						</div>
+						<div class="feature-tags-wrap">
+							<span class="feature-badge-updated">UPDATED</span>
+							<span class="feature-category">Performance</span>
+						</div>
+					</div>
+					<h3 class="feature-title">Performance &amp; Texture Compression</h3>
+					<p class="feature-text">Major engine-wide overhaul with compressed textures, lazy frame creation,
+						gated inactive locales, flavor-split modules, texture-based shadows, and 60fps throttling. Pair
+						with <code>/eltruism performance</code> or <code>/eltruism encountercheck</code>.</p>
+				</article>
+
+				<article class="feature-card" data-new="true" data-cat="visuals">
+					<div class="feature-top">
+						<div class="feature-icon-box" aria-hidden="true">
+							<svg class="feature-svg" viewBox="0 0 24 24" width="22" height="22" fill="none"
+								stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+								<rect x="3" y="3" width="18" height="18" rx="2" />
+								<path d="M3 9h18M9 21V9" />
+							</svg>
+						</div>
+						<div class="feature-tags-wrap">
+							<span class="feature-badge-updated">UPDATED</span>
+							<span class="feature-category">Profiles</span>
+						</div>
 					</div>
 					<h3 class="feature-title">Tailored Profiles &amp; Thin Mode</h3>
-					<p class="feature-text">Handcrafted DPS/Tank, Healer, Thin Mode, and Alternative Group Frame layouts
-						verified across 1080p, 1440p, 4K, and Ultrawide. Includes clean debuff-prioritized raid frames
-						and 1-click Fader toggling (<code>/eltruism fader</code>).</p>
+					<p class="feature-text">Handcrafted DPS/Tank, Healer, Alternative Group Frame, and refreshed
+						<strong>Thin Mode</strong> (with Releaf icons, centered mail icon, and improved tags) verified
+						across 1080p to 4K &amp; Ultrawide, with 1-click fader toggling (<code>/eltruism fader</code>).
+					</p>
 				</article>
 
-				<article class="feature-card">
+				<article class="feature-card" data-new="true" data-cat="visuals">
 					<div class="feature-top">
-						<div class="feature-icon-box">
-							<span class="feature-icon" aria-hidden="true">🌈</span>
+						<div class="feature-icon-box" aria-hidden="true">
+							<svg class="feature-svg" viewBox="0 0 24 24" width="22" height="22" fill="none"
+								stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+								<circle cx="13.5" cy="6.5" r="2.5" />
+								<circle cx="17.5" cy="10.5" r="2" />
+								<circle cx="8.5" cy="7.5" r="2" />
+								<circle cx="6.5" cy="12.5" r="2" />
+								<path d="M12 22c4.97 0 9-3.8 9-8.5 0-5.25-4.03-9.5-9-9.5S3 8.25 3 13.5c0 2.5 1.5 4 3.5 4h1.8c1 0 1.7.8 1.7 1.8 0 1.5 1 2.7 2 2.7z" />
+							</svg>
 						</div>
-						<span class="feature-category">Visuals</span>
+						<div class="feature-tags-wrap">
+							<span class="feature-badge-updated">UPDATED</span>
+							<span class="feature-category">Visuals</span>
+						</div>
 					</div>
-					<h3 class="feature-title">Signature Gradients</h3>
-					<p class="feature-text">Smooth color gradients across Unitframes, Raid Frames, Nameplates, Castbars,
-						Aurabars, and Damage Meters — powered by cached Lua color tables for maximum FPS in 40-player
-						encounters.</p>
+					<h3 class="feature-title">Signature Gradients &amp; Aura Filters</h3>
+					<p class="feature-text">Smooth Lua-cached color gradients across Unitframes, Raid Frames,
+						Nameplates, Castbars, Aurabars, and Damage Meters — plus updated Retail &amp; Forever Aura
+						Filters for Enrage/CC tracking and 1-click ElvUI default <strong>Reset</strong> buttons.</p>
 				</article>
 
-				<article class="feature-card feature-card-highlight">
+				<article class="feature-card" data-cat="visuals combat">
 					<div class="feature-top">
-						<div class="feature-icon-box">
-							<span class="feature-icon" aria-hidden="true">✨</span>
+						<div class="feature-icon-box" aria-hidden="true">
+							<svg class="feature-svg" viewBox="0 0 24 24" width="22" height="22" fill="none"
+								stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+								<path d="m12 3 1.9 5.8L20 11l-6.1 2.2L12 19l-1.9-5.8L4 11l6.1-2.2L12 3z" />
+							</svg>
 						</div>
 						<span class="feature-category">Custom Glow</span>
 					</div>
 					<h3 class="feature-title">Custom Glow Engine</h3>
-					<p class="feature-text">Replaces Blizzard's default spell procs across Action Bars, Pet Bar,
-						Unitframes, and Nameplates with six styles: <strong>Pixel</strong>, <strong>Autocast</strong>,
-						<strong>Border Pulse</strong>, <strong>Bling</strong>, <strong>Proc</strong>, and
-						<strong>Blizzard</strong>, plus Dispel Glow (with Pixel fallback), Shaman totem colors, and
-						3-color animated gradients.</p>
+					<p class="feature-text">Replaces default spell procs across Action Bars, Pet Bar, Unitframes, and
+						Nameplates with six styles: <strong>Pixel</strong>, <strong>Autocast</strong>, <strong>Border
+							Pulse</strong>, <strong>Bling</strong>, <strong>Proc</strong>, and <strong>Blizzard</strong>
+						— plus Dispel Glow, 3-color animated gradients, and Shaman totem glows (now in Wrath &amp;
+						Forever).</p>
 				</article>
 
-				<article class="feature-card feature-card-highlight">
+				<article class="feature-card" data-cat="combat">
 					<div class="feature-top">
-						<div class="feature-icon-box">
-							<span class="feature-icon" aria-hidden="true">🗺️</span>
+						<div class="feature-icon-box" aria-hidden="true">
+							<svg class="feature-svg" viewBox="0 0 24 24" width="22" height="22" fill="none"
+								stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+								<rect x="2" y="5" width="20" height="14" rx="2" />
+								<path d="M6 9h.01M10 9h.01M14 9h.01M18 9h.01M8 13h8" />
+							</svg>
 						</div>
-						<div class="feature-tags-wrap">
-							<span class="feature-badge-new">NEW</span>
-							<span class="feature-category">Minimap</span>
-						</div>
-					</div>
-					<h3 class="feature-title">Rectangle Minimap &amp; Button Bar</h3>
-					<p class="feature-text">Switch your minimap to a crisp <strong>16:9</strong>, <strong>4:3</strong>,
-						or <strong>2:1</strong> rectangle (or classic circle) with Questie pin masking. Gather and skin
-						addon and Blizzard minimap icons into a movable Minimap Button Bar with mouseover fade and combat
-						hiding.</p>
-				</article>
-
-				<article class="feature-card feature-card-highlight">
-					<div class="feature-top">
-						<div class="feature-icon-box">
-							<span class="feature-icon" aria-hidden="true">⌨️</span>
-						</div>
-						<div class="feature-tags-wrap">
-							<span class="feature-badge-new">NEW</span>
-							<span class="feature-category">ActionBars</span>
-						</div>
+						<span class="feature-category">ActionBars</span>
 					</div>
 					<h3 class="feature-title">Hold to Cast Fix</h3>
 					<p class="feature-text">Fixes Blizzard's Press and Hold Casting on ElvUI ActionBars in Retail and
-						Forever by routing keybinds to native ActionButton commands, with optional spell macro
-						conversion, auto-upgrading ranks, and <code>/eltruism holdtocast</code>.</p>
+						Forever by routing keybinds to native ActionButton commands — updated for paged bars and reduced
+						blocked actions, with spell macro conversion and <code>/eltruism holdtocast</code>.</p>
 				</article>
 
-				<article class="feature-card">
+				<article class="feature-card" data-cat="combat">
 					<div class="feature-top">
-						<div class="feature-icon-box">
-							<span class="feature-icon" aria-hidden="true">📊</span>
-						</div>
-						<div class="feature-tags-wrap">
-							<span class="feature-badge-new">NEW</span>
-							<span class="feature-category">Skins</span>
-						</div>
-					</div>
-					<h3 class="feature-title">Blizzard Damage Meter Skin</h3>
-					<p class="feature-text">Styles Blizzard's native Damage Meter in Retail and Forever with gradient
-						bars, shadows, mouseover controls, right-chat embedding with out-of-combat hiding, and
-						customizable Class or Specialization icon packs.</p>
-				</article>
-
-				<article class="feature-card">
-					<div class="feature-top">
-						<div class="feature-icon-box">
-							<span class="feature-icon" aria-hidden="true">🛡️</span>
+						<div class="feature-icon-box" aria-hidden="true">
+							<svg class="feature-svg" viewBox="0 0 24 24" width="22" height="22" fill="none"
+								stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+								<rect x="3" y="5" width="18" height="5" rx="1.5" />
+								<rect x="3" y="14" width="18" height="5" rx="1.5" />
+								<path d="M7 7.5h6M7 16.5h10" />
+							</svg>
 						</div>
 						<span class="feature-category">Nameplates</span>
 					</div>
 					<h3 class="feature-title">Dynamic Threat Nameplates</h3>
-					<p class="feature-text">Intelligent nameplate height scaling, integrated power bar autopositioning,
-						color-coded threat borders, aura glows, and separate enemy castbar target display for effortless
-						pulls and crowd control.</p>
+					<p class="feature-text">Combat-aware dynamic nameplate height scaling, threat gradients synced with
+						ElvUI threat &amp; Solo Color settings, reliable auto-hiding power bars, secret-safe class &amp;
+						reaction handling, aura glows, and separate enemy castbar targets.</p>
 				</article>
 
-				<article class="feature-card">
+				<article class="feature-card" data-new="true" data-cat="combat">
 					<div class="feature-top">
-						<div class="feature-icon-box">
-							<span class="feature-icon" aria-hidden="true">🎯</span>
+						<div class="feature-icon-box" aria-hidden="true">
+							<svg class="feature-svg" viewBox="0 0 24 24" width="22" height="22" fill="none"
+								stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+								<circle cx="12" cy="12" r="9" />
+								<circle cx="12" cy="12" r="4" />
+								<path d="M12 3v2M12 19v2M3 12h2M19 12h2" />
+							</svg>
 						</div>
-						<span class="feature-category">Cursor HUD</span>
+						<div class="feature-tags-wrap">
+							<span class="feature-badge-updated">UPDATED</span>
+							<span class="feature-category">Cursor HUD</span>
+						</div>
 					</div>
 					<h3 class="feature-title">Cursor Casts, GCD &amp; Cooldowns</h3>
 					<p class="feature-text">Rotating HUD rings anchored to your cursor displaying cast progress, GCD,
-						combat status, and ability cooldown flashes across Retail, Forever, and Classic, with 15 ring
-						textures and optional sound alerts.</p>
+						combat status, and ability cooldown flashes across Retail (Patch 12.2 Color Curve ready),
+						Forever, and Classic — with 15 ring textures, optional cooldown shadows, and sound alerts.</p>
 				</article>
 
-				<article class="feature-card">
+				<article class="feature-card" data-cat="combat">
 					<div class="feature-top">
-						<div class="feature-icon-box">
-							<span class="feature-icon" aria-hidden="true">🔊</span>
+						<div class="feature-icon-box" aria-hidden="true">
+							<svg class="feature-svg" viewBox="0 0 24 24" width="22" height="22" fill="none"
+								stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+								<polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5" />
+								<path d="M15.54 8.46a5 5 0 0 1 0 7.07M19.07 4.93a10 10 0 0 1 0 14.14" />
+							</svg>
 						</div>
 						<span class="feature-category">Cooldowns</span>
 					</div>
@@ -394,129 +616,102 @@
 						Forever, and Classic.</p>
 				</article>
 
-				<article class="feature-card">
+				<article class="feature-card" data-cat="maps">
 					<div class="feature-top">
-						<div class="feature-icon-box">
-							<span class="feature-icon" aria-hidden="true">📜</span>
+						<div class="feature-icon-box" aria-hidden="true">
+							<svg class="feature-svg" viewBox="0 0 24 24" width="22" height="22" fill="none"
+								stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+								<path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z" />
+								<polyline points="14 2 14 8 20 8" />
+								<path d="M9 15l2 2 4-4" />
+							</svg>
 						</div>
-						<div class="feature-tags-wrap">
-							<span class="feature-badge-new">NEW</span>
-							<span class="feature-category">Quests</span>
-						</div>
+						<span class="feature-category">Quests</span>
 					</div>
 					<h3 class="feature-title">Smart Questing &amp; Quest Item Bar</h3>
 					<p class="feature-text">Automatically track only quests in your current zone/map, keep objectives
-						positioned reliably after leveling up, and use the rewritten movable Quest Item Bar with keybinds
+						anchored cleanly after leveling up, and use the rewritten movable Quest Item Bar with keybinds
 						and ActionBar 1 visibility sync.</p>
 				</article>
 
-				<article class="feature-card">
+				<article class="feature-card" data-new="true" data-cat="visuals">
 					<div class="feature-top">
-						<div class="feature-icon-box">
-							<span class="feature-icon" aria-hidden="true">🎨</span>
-						</div>
-						<span class="feature-category">Themes &amp; Skins</span>
-					</div>
-					<h3 class="feature-title">Sleek Shadows, Themes &amp; Skins</h3>
-					<p class="feature-text">Fine-tuned soft frame shadows, Dark &amp; Light modes, transparent unitframe
-						health (<code>/eltruism transparent</code>), unified interrupt castbars, rebuilt Ace3-matched DBM
-						skin, FollowTheArrow skin, and enhanced Character, Inspect, and Quest panels.</p>
-				</article>
-
-				<article class="feature-card">
-					<div class="feature-top">
-						<div class="feature-icon-box">
-							<span class="feature-icon" aria-hidden="true">⚡</span>
-						</div>
-						<span class="feature-category">Performance</span>
-					</div>
-					<h3 class="feature-title">Engine-Wide Combat Performance</h3>
-					<p class="feature-text">Heavily optimized hooks, texture lookups, and color caching across shadows,
-						gradients, borders, tooltips, and nameplates. Use <code>/eltruism performance</code> or
-						<code>/eltruism encountercheck</code> to maximize combat FPS.</p>
-				</article>
-
-				<article class="feature-card">
-					<div class="feature-top">
-						<div class="feature-icon-box">
-							<span class="feature-icon" aria-hidden="true">🛠️</span>
+						<div class="feature-icon-box" aria-hidden="true">
+							<svg class="feature-svg" viewBox="0 0 24 24" width="22" height="22" fill="none"
+								stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+								<path d="M12 2 2 7l10 5 10-5-10-5z" />
+								<path d="m2 17 10 5 10-5M2 12l10 5 10-5" />
+							</svg>
 						</div>
 						<div class="feature-tags-wrap">
-							<span class="feature-badge-new">NEW</span>
-							<span class="feature-category">Tools</span>
+							<span class="feature-badge-updated">UPDATED</span>
+							<span class="feature-category">Themes &amp; Skins</span>
 						</div>
 					</div>
-					<h3 class="feature-title">Secret Tracker, Alt Setup &amp; Help</h3>
-					<p class="feature-text">Monitor modern addon restriction states live with the Secret Tracker DataText
-						(Retail &amp; Forever), set up alts in one command via <code>/eltruism newchar</code>, and use
-						the redesigned in-game <strong>Help</strong> tab with quick-action fixes.</p>
+					<h3 class="feature-title">Reworked Shadows, Themes &amp; Skins</h3>
+					<p class="feature-text">Texture-based frame shadows (including Forever Shard Transfer, Group Finder
+						tooltips, and Shaman Totems), Dark &amp; Light modes, transparent health
+						(<code>/eltruism transparent</code>), unified interrupt castbars, and refreshed Character,
+						Inspect, Quest, and addon skins.</p>
 				</article>
 
-				<article class="feature-card">
+				<article class="feature-card" data-new="true" data-cat="maps tools">
 					<div class="feature-top">
-						<div class="feature-icon-box">
-							<span class="feature-icon" aria-hidden="true">💎</span>
+						<div class="feature-icon-box" aria-hidden="true">
+							<svg class="feature-svg" viewBox="0 0 24 24" width="22" height="22" fill="none"
+								stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+								<path d="M6 3h12l4 6-10 13L2 9z" />
+								<path d="M2 9h20M12 22 8 9l4-6 4 6-4 13z" />
+							</svg>
 						</div>
-						<span class="feature-category">Quality of Life</span>
+						<div class="feature-tags-wrap">
+							<span class="feature-badge-updated">UPDATED</span>
+							<span class="feature-category">Loot &amp; QoL</span>
+						</div>
 					</div>
-					<h3 class="feature-title">Instant Fast Loot &amp; Wishlist</h3>
-					<p class="feature-text">Zero-lag instant auto-looting, a rewritten standalone movable LootText engine
-						with no Blizzard CombatText dependency, automated junk selling, and a personal loot wishlist
-						that auto-removes obtained drops.</p>
+					<h3 class="feature-title">Fast Loot, LootText &amp; Wishlist</h3>
+					<p class="feature-text">Zero-lag instant auto-looting, a standalone movable LootText engine with
+						configurable <strong>Up or Down</strong> scroll direction (zero library dependencies, improved
+						skill &amp; honor alerts), automated junk selling, and an auto-clearing loot wishlist.</p>
 				</article>
 
-				<article class="feature-card">
+				<article class="feature-card" data-new="true" data-cat="tools">
 					<div class="feature-top">
-						<div class="feature-icon-box">
-							<span class="feature-icon" aria-hidden="true">💬</span>
+						<div class="feature-icon-box" aria-hidden="true">
+							<svg class="feature-svg" viewBox="0 0 24 24" width="22" height="22" fill="none"
+								stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+								<path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z" />
+							</svg>
 						</div>
-						<span class="feature-category">Chat &amp; Social</span>
+						<div class="feature-tags-wrap">
+							<span class="feature-badge-updated">UPDATED</span>
+							<span class="feature-category">Chat &amp; Social</span>
+						</div>
 					</div>
-					<h3 class="feature-title">Chat Levels, <code>!keys</code> &amp; Group Finder</h3>
-					<p class="feature-text">Difficulty-colored player levels, font-scaled race/gender icons, inline item
-						icons, and <code>!keys</code> / <code>/!keys</code> keystone sharing with automatic pedestal
-						slotting — plus Mythic+ Group Finder spec icons, rating, and region tags.</p>
+					<h3 class="feature-title">Chat Icons, <code>!keys</code> &amp; Group Finder</h3>
+					<p class="feature-text">Difficulty-colored player levels, font-scaled race icons, inline item &amp;
+						<strong>Appearance (transmog)</strong> icons, Hunter <code>[happiness:discord]</code> pet tag,
+						Retail <code>!keys</code> pedestal auto-slotting, and Group Finder class icons &amp; region
+						flags in Retail and Forever.</p>
 				</article>
 
-				<article class="feature-card">
+				<article class="feature-card" data-cat="tools combat">
 					<div class="feature-top">
-						<div class="feature-icon-box">
-							<span class="feature-icon" aria-hidden="true">🧭</span>
+						<div class="feature-icon-box" aria-hidden="true">
+							<svg class="feature-svg" viewBox="0 0 24 24" width="22" height="22" fill="none"
+								stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+								<path d="M9 18V5l12-2v13" />
+								<circle cx="6" cy="18" r="3" />
+								<circle cx="18" cy="16" r="3" />
+							</svg>
 						</div>
-						<span class="feature-category">Utilities</span>
+						<span class="feature-category">Tools &amp; Immersion</span>
 					</div>
-					<h3 class="feature-title">Waypoints, Bags &amp; Portrait Crests</h3>
-					<p class="feature-text">Enhanced <code>/way</code> waypoints with travel ETA and pin naming, 1-click
-						bag buttons (Rogue poisons, Fishing, professions), high-definition Rare/Boss portrait crests with
-						3D models, and Forever ranged swing timer auto-hide.</p>
-				</article>
-
-				<article class="feature-card">
-					<div class="feature-top">
-						<div class="feature-icon-box">
-							<span class="feature-icon" aria-hidden="true">🎵</span>
-						</div>
-						<span class="feature-category">Immersion</span>
-					</div>
-					<h3 class="feature-title">Encounter, Boss &amp; Duel Music</h3>
-					<p class="feature-text">Contextual combat playlists, custom boss encounter themes, dedicated 1v1 Duel
-						music with in-game file previews, relaxing AFK screens, and animated mail notifications with
-						custom sounds or TTS.</p>
-				</article>
-
-				<article class="feature-card">
-					<div class="feature-top">
-						<div class="feature-icon-box">
-							<span class="feature-icon" aria-hidden="true">⚙️</span>
-						</div>
-						<span class="feature-category">Modularity</span>
-					</div>
-					<h3 class="feature-title">Multi-Expansion &amp; 100% Modular</h3>
-					<p class="feature-text">Actively maintained for <strong>Midnight (Retail)</strong>,
-						<strong>World of Warcraft Forever</strong>, <strong>Mists of Pandaria Classic</strong>,
-						<strong>Wrath Titan Reforged</strong>, <strong>Burning Crusade Anniversary</strong>, and
-						<strong>Classic Era</strong>. Every module is independently toggleable via
-						<code>/eltruism</code>.</p>
+					<h3 class="feature-title">Tracker, Alt Setup, Bags &amp; Music</h3>
+					<p class="feature-text">Live Secret Tracker &amp; combat-ready Stats DataTexts, 1-command alt setup
+						(<code>/eltruism newchar</code>), categorized <strong>Help</strong> tab, 1-click bag profession
+						buttons, HD Rare/Boss portrait crests, relaxing AFK screens, and Combat, Boss &amp; Duel music.
+					</p>
 				</article>
 			</div>
 		</section>
@@ -524,8 +719,8 @@
 		<section id="addons" class="section-block section-deferred">
 			<div class="section-header">
 				<h2 class="section-title">Addon Profiles &amp; Skins</h2>
-				<p class="section-subtitle">Tailored 1-click installer profiles plus cohesive skins across Blizzard and
-					popular companion addons.</p>
+				<p class="section-subtitle">Tailored 1-click installer profiles plus cohesive skins across Blizzard frames
+					and popular companion addons.</p>
 			</div>
 
 			<div class="addons-group">
@@ -558,6 +753,7 @@
 					<div class="addon-chip">
 						<span class="addon-dot" aria-hidden="true"></span>
 						<span class="addon-name">WarpDeplete</span>
+						<span class="addon-tag">Retail</span>
 					</div>
 					<div class="addon-chip">
 						<span class="addon-dot" aria-hidden="true"></span>
@@ -565,15 +761,28 @@
 					</div>
 					<div class="addon-chip">
 						<span class="addon-dot" aria-hidden="true"></span>
-						<span class="addon-name">Gladdy (Classic)</span>
+						<span class="addon-name">ElvUI Shadow &amp; Light</span>
+						<span class="addon-tag">All</span>
+					</div>
+					<div class="addon-chip">
+						<span class="addon-dot" aria-hidden="true"></span>
+						<span class="addon-name">ElvUI WindTools</span>
+						<span class="addon-tag">Retail &amp; Forever</span>
+					</div>
+					<div class="addon-chip">
+						<span class="addon-dot" aria-hidden="true"></span>
+						<span class="addon-name">Gladdy</span>
+						<span class="addon-tag">Classic</span>
 					</div>
 					<div class="addon-chip">
 						<span class="addon-dot" aria-hidden="true"></span>
 						<span class="addon-name">Nameplate Scrolling Combat Text</span>
+						<span class="addon-tag">Classic</span>
 					</div>
 					<div class="addon-chip">
 						<span class="addon-dot" aria-hidden="true"></span>
 						<span class="addon-name">ElvUI Floating Combat Text</span>
+						<span class="addon-tag">Classic</span>
 					</div>
 				</div>
 			</div>
@@ -584,10 +793,20 @@
 					<div class="addon-chip">
 						<span class="addon-dot" aria-hidden="true"></span>
 						<span class="addon-name">Blizzard Damage Meter</span>
+						<span class="addon-tag">Retail &amp; Forever</span>
+					</div>
+					<div class="addon-chip">
+						<span class="addon-dot" aria-hidden="true"></span>
+						<span class="addon-name">Cooldown Manager</span>
+						<span class="addon-tag">Retail &amp; Forever</span>
 					</div>
 					<div class="addon-chip">
 						<span class="addon-dot" aria-hidden="true"></span>
 						<span class="addon-name">Ace3 &amp; ElvUI Frames</span>
+					</div>
+					<div class="addon-chip">
+						<span class="addon-dot" aria-hidden="true"></span>
+						<span class="addon-name">BagSync</span>
 					</div>
 					<div class="addon-chip">
 						<span class="addon-dot" aria-hidden="true"></span>
@@ -620,18 +839,17 @@
 					<div class="addon-chip">
 						<span class="addon-dot" aria-hidden="true"></span>
 						<span class="addon-name">SimulationCraft</span>
-					</div>
-					<div class="addon-chip">
-						<span class="addon-dot" aria-hidden="true"></span>
-						<span class="addon-name">Hekili</span>
+						<span class="addon-tag">Retail &amp; Forever</span>
 					</div>
 					<div class="addon-chip">
 						<span class="addon-dot" aria-hidden="true"></span>
 						<span class="addon-name">PallyPower</span>
+						<span class="addon-tag">Classic &amp; Forever</span>
 					</div>
 					<div class="addon-chip">
 						<span class="addon-dot" aria-hidden="true"></span>
-						<span class="addon-name">OmniCD &amp; WeakAuras (Classic)</span>
+						<span class="addon-name">OmniCD &amp; WeakAuras</span>
+						<span class="addon-tag">Classic</span>
 					</div>
 				</div>
 			</div>
@@ -670,8 +888,8 @@
 					<div class="step-num">3</div>
 					<h3 class="step-title">Run In-Game Installer</h3>
 					<p class="step-desc">Log into World of Warcraft to launch the setup installer automatically, or type
-						<code>/eltruism</code> anytime to configure modules, browse the <strong>Help</strong> tab, or run
-						<code>/eltruism newchar</code> on alts.</p>
+						<code>/eltruism</code> anytime to configure modules, browse the <strong>Help</strong> tab, or
+						run <code>/eltruism newchar</code> on alts.</p>
 					<span class="step-code">/eltruism</span>
 				</div>
 			</div>
@@ -722,12 +940,13 @@
 					</div>
 					<div class="cmd-item">
 						<code>/way &lt;x&gt; &lt;y&gt; [title]</code>
-						<span>Sets a map waypoint with distance, ETA, and arrow navigation (<code>/eway</code> with
-							TomTom)</span>
+						<span>Sets a map waypoint with distance, ETA, quest steps, and arrow navigation
+							(<code>/eway</code> with TomTom)</span>
 					</div>
 					<div class="cmd-item">
-						<code>!keys / /!keys</code>
-						<span>Links your Mythic+ or Delve keystone in chat and auto-slots it at the pedestal</span>
+						<code>!keys and !keys</code>
+						<span>Links your Mythic+ or Delve keystone in chat and auto-slots it at the pedestal
+							(Retail)</span>
 					</div>
 				</div>
 
@@ -780,7 +999,7 @@
 				<div class="community-text">
 					<h2 class="community-heading">Join the Eltruism Community</h2>
 					<p class="community-sub">Have questions, feedback, or want to share your UI screenshots? Join our
-						active Discord server, follow video guides, or support development on Patreon.</p>
+						active Discord server, browse the latest changelog, or support development on Patreon.</p>
 				</div>
 				<div class="community-buttons">
 					<a class="button button-primary" href="https://discord.gg/rBXNxUY6pk" target="_blank"
@@ -791,6 +1010,10 @@
 						rel="noopener noreferrer">
 						<span>GitHub Repository</span>
 					</a>
+					<a class="button button-secondary" href="https://github.com/eltreum0/eltruism/blob/main/Changelog.md"
+						target="_blank" rel="noopener noreferrer">
+						<span>Changelog</span>
+					</a>
 					<a class="button button-outline" href="https://www.patreon.com/eltreum" target="_blank"
 						rel="noopener noreferrer">
 						<span>Support on Patreon</span>
@@ -800,7 +1023,7 @@
 		</section>
 
 		<footer class="site-footer">
-			<div class="hero-badge">
+			<div class="hero-badge footer-thanks">
 				<p class="feature-text">Special thanks to the ElvUI community, especially <span
 						class="animated-gradient-simpy"
 						title="Simpy, his name might be shorter sometimes even though he fixes a lot of things">Simpy</span>,
@@ -814,6 +1037,8 @@
 			<div class="footer-links">
 				<a href="https://discord.gg/rBXNxUY6pk" target="_blank" rel="noopener noreferrer">Discord</a>
 				<a href="https://github.com/eltreum0/eltruism" target="_blank" rel="noopener noreferrer">GitHub</a>
+				<a href="https://github.com/eltreum0/eltruism/blob/main/Changelog.md" target="_blank"
+					rel="noopener noreferrer">Changelog</a>
 				<a href="https://www.curseforge.com/wow/addons/elvui-eltruism" target="_blank"
 					rel="noopener noreferrer">CurseForge</a>
 				<a href="https://addons.wago.io/addons/elvui-eltruism" target="_blank"
@@ -828,15 +1053,14 @@
 		</footer>
 	</main>
 
-	<div id="preview1" class="lightbox-modal" popover="auto" role="dialog" aria-modal="true"
-		aria-labelledby="preview1-title">
+	<div id="preview1" class="lightbox-modal" popover="auto" role="dialog" aria-labelledby="preview1-title">
 		<div class="lightbox-topbar">
 			<span id="preview1-title" class="lightbox-title">DPS &amp; Tank Profile — 4K Screenshot</span>
 			<div class="lightbox-controls">
 				<a href="Preview1Full.webp" target="_blank" rel="noopener noreferrer" class="lightbox-external">Open
 					Full Image ↗</a>
 				<button type="button" class="lightbox-close" popovertarget="preview1" popovertargetaction="hide"
-					aria-label="Close modal">&times;</button>
+					aria-label="Close preview">&times;</button>
 			</div>
 		</div>
 		<div class="lightbox-media">
@@ -844,19 +1068,19 @@
 				height="2160" loading="lazy" decoding="async" fetchpriority="low">
 		</div>
 		<div class="lightbox-footer">
+			<span class="lightbox-counter">1 / 4</span>
 			<span class="lightbox-hint">Press Esc or click outside to close</span>
 		</div>
 	</div>
 
-	<div id="preview2" class="lightbox-modal" popover="auto" role="dialog" aria-modal="true"
-		aria-labelledby="preview2-title">
+	<div id="preview2" class="lightbox-modal" popover="auto" role="dialog" aria-labelledby="preview2-title">
 		<div class="lightbox-topbar">
 			<span id="preview2-title" class="lightbox-title">Healer Profile — 4K Screenshot</span>
 			<div class="lightbox-controls">
 				<a href="Preview2Full.webp" target="_blank" rel="noopener noreferrer" class="lightbox-external">Open
 					Full Image ↗</a>
 				<button type="button" class="lightbox-close" popovertarget="preview2" popovertargetaction="hide"
-					aria-label="Close modal">&times;</button>
+					aria-label="Close preview">&times;</button>
 			</div>
 		</div>
 		<div class="lightbox-media">
@@ -864,19 +1088,19 @@
 				loading="lazy" decoding="async" fetchpriority="low">
 		</div>
 		<div class="lightbox-footer">
+			<span class="lightbox-counter">2 / 4</span>
 			<span class="lightbox-hint">Press Esc or click outside to close</span>
 		</div>
 	</div>
 
-	<div id="preview3" class="lightbox-modal" popover="auto" role="dialog" aria-modal="true"
-		aria-labelledby="preview3-title">
+	<div id="preview3" class="lightbox-modal" popover="auto" role="dialog" aria-labelledby="preview3-title">
 		<div class="lightbox-topbar">
 			<span id="preview3-title" class="lightbox-title">Skins, Dark &amp; Light Themes — 4K Screenshot</span>
 			<div class="lightbox-controls">
 				<a href="Preview3Full.webp" target="_blank" rel="noopener noreferrer" class="lightbox-external">Open
 					Full Image ↗</a>
 				<button type="button" class="lightbox-close" popovertarget="preview3" popovertargetaction="hide"
-					aria-label="Close modal">&times;</button>
+					aria-label="Close preview">&times;</button>
 			</div>
 		</div>
 		<div class="lightbox-media">
@@ -884,19 +1108,19 @@
 				loading="lazy" decoding="async" fetchpriority="low">
 		</div>
 		<div class="lightbox-footer">
+			<span class="lightbox-counter">3 / 4</span>
 			<span class="lightbox-hint">Press Esc or click outside to close</span>
 		</div>
 	</div>
 
-	<div id="preview4" class="lightbox-modal" popover="auto" role="dialog" aria-modal="true"
-		aria-labelledby="preview4-title">
+	<div id="preview4" class="lightbox-modal" popover="auto" role="dialog" aria-labelledby="preview4-title">
 		<div class="lightbox-topbar">
 			<span id="preview4-title" class="lightbox-title">Nameplates &amp; Castbars — 4K Screenshot</span>
 			<div class="lightbox-controls">
 				<a href="Preview4Full.webp" target="_blank" rel="noopener noreferrer" class="lightbox-external">Open
 					Full Image ↗</a>
 				<button type="button" class="lightbox-close" popovertarget="preview4" popovertargetaction="hide"
-					aria-label="Close modal">&times;</button>
+					aria-label="Close preview">&times;</button>
 			</div>
 		</div>
 		<div class="lightbox-media">
@@ -904,6 +1128,7 @@
 				height="2160" loading="lazy" decoding="async" fetchpriority="low">
 		</div>
 		<div class="lightbox-footer">
+			<span class="lightbox-counter">4 / 4</span>
 			<span class="lightbox-hint">Press Esc or click outside to close</span>
 		</div>
 	</div>
