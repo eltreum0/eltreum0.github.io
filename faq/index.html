@@ -1,0 +1,554 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<meta name="color-scheme" content="dark">
+	<title>FAQ &amp; Help — Eltruism ElvUI Plugin</title>
+	<meta name="description"
+		content="Frequently Asked Questions and troubleshooting guide for the Eltruism ElvUI plugin: ActionBars, fader, paging, borders, chat hiding, combat text, loot rolls, performance, and slash commands.">
+	<meta name="author" content="Eltreum">
+	<link rel="canonical" href="https://eltruism.com/faq/">
+
+	<meta property="og:type" content="website">
+	<meta property="og:url" content="https://eltruism.com/faq/">
+	<meta property="og:title" content="FAQ &amp; Help — Eltruism ElvUI Plugin">
+	<meta property="og:description"
+		content="Answers and quick commands for common Eltruism and ElvUI questions — matching the in-game Help tab.">
+	<meta property="og:image" content="https://eltruism.com/PagePreview1.webp">
+
+	<meta name="theme-color" content="#0b0c0f">
+	<link rel="icon" type="image/png" href="../favicon.png">
+
+	<link rel="preload" as="font" type="font/woff2" href="../roboto-v48-latin-700.woff2" crossorigin>
+	<link rel="stylesheet" href="../styles.css">
+</head>
+
+<body>
+	<nav class="site-nav" aria-label="Main Navigation">
+		<div class="nav-inner">
+			<a href="../index.html" class="nav-brand" aria-label="Eltruism Home">
+				<img src="../logo.webp" alt="Eltruism Crest" class="nav-logo" width="28" height="28">
+				<span class="nav-brand-text">ELTRUISM</span>
+			</a>
+			<ul class="nav-links">
+				<li><a href="../index.html#previews">Showcase</a></li>
+				<li><a href="../index.html#features">Features</a></li>
+				<li><a href="../index.html#addons">Addons</a></li>
+				<li><a href="../index.html#install">Install</a></li>
+				<li><a href="index.html" aria-current="page">FAQ</a></li>
+			</ul>
+			<div class="nav-actions">
+				<a href="https://discord.gg/rBXNxUY6pk" target="_blank" rel="noopener noreferrer"
+					class="nav-btn nav-btn-discord" aria-label="Join Discord">
+					<svg class="icon" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" fill="currentColor">
+						<path
+							d="M20.317 4.37a19.791 19.791 0 0 0-4.885-1.515.074.074 0 0 0-.079.037c-.21.375-.444.864-.608 1.25a18.27 18.27 0 0 0-5.487 0 12.64 12.64 0 0 0-.617-1.25.077.077 0 0 0-.079-.037A19.736 19.736 0 0 0 3.677 4.37a.07.07 0 0 0-.032.027C.533 9.046-.32 13.58.099 18.057a.082.082 0 0 0 .031.057 19.9 19.9 0 0 0 5.993 3.03.078.078 0 0 0 .084-.028c.462-.63.874-1.295 1.226-1.994.021-.041.001-.09-.041-.106a13.107 13.107 0 0 1-1.872-.892.077.077 0 0 1-.008-.128 10.2 10.2 0 0 0 .372-.292.074.074 0 0 1 .077-.01c3.929 1.793 8.18 1.793 12.061 0a.074.074 0 0 1 .078.01c.12.098.246.198.373.292a.077.077 0 0 1-.006.127 12.299 12.299 0 0 1-1.873.893.077.077 0 0 0-.041.107c.36.698.772 1.362 1.225 1.993a.076.076 0 0 0 .084.028 19.839 19.839 0 0 0 6.002-3.03.077.077 0 0 0 .032-.054c.5-5.177-.838-9.674-3.549-13.66a.061.061 0 0 0-.031-.028zM8.02 15.33c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.956-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.956 2.418-2.157 2.418zm7.975 0c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.955-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.946 2.418-2.157 2.418z" />
+					</svg>
+					<span>Discord</span>
+				</a>
+				<a href="../index.html#install" class="nav-btn nav-btn-primary">
+					<span>Install</span>
+				</a>
+			</div>
+		</div>
+	</nav>
+
+	<main id="main-content" class="page-container">
+		<header class="faq-hero">
+			<h1 class="faq-title">FAQ &amp; Help</h1>
+			<hr class="section-bar" aria-hidden="true">
+			<p class="section-subtitle">Direct answers from the in-game <strong>Eltruism &rsaquo; Help</strong> tab.
+				Click the <code>#</code> next to any question to copy a direct link to share in Discord.</p>
+		</header>
+
+		<div id="faq-root">
+			<fieldset class="faq-filters">
+				<legend class="sr-only">Filter FAQ by category</legend>
+
+				<input type="radio" name="faq-cat" id="faq-all" class="sr-only faq-input" checked>
+				<label for="faq-all" class="faq-tab">All</label>
+
+				<input type="radio" name="faq-cat" id="faq-frames" class="sr-only faq-input">
+				<label for="faq-frames" class="faq-tab">Frames &amp; ActionBars</label>
+
+				<input type="radio" name="faq-cat" id="faq-chat" class="sr-only faq-input">
+				<label for="faq-chat" class="faq-tab">Chat &amp; Combat Text</label>
+
+				<input type="radio" name="faq-cat" id="faq-setup" class="sr-only faq-input">
+				<label for="faq-setup" class="faq-tab">Setup &amp; Performance</label>
+
+				<input type="radio" name="faq-cat" id="faq-commands" class="sr-only faq-input">
+				<label for="faq-commands" class="faq-tab">Commands &amp; Debug</label>
+			</fieldset>
+
+			<!-- Frames & ActionBars -->
+			<section class="faq-group" data-group="frames" aria-labelledby="group-frames">
+				<div class="faq-group-head">
+					<span class="el-icon" style="--i:0" aria-hidden="true"></span>
+					<h2 id="group-frames">Frames &amp; ActionBars</h2>
+				</div>
+				<div class="faq-list">
+					<article id="fader" class="faq-item">
+						<div class="faq-q-row">
+							<h3>My action bars and unitframes keep disappearing!</h3>
+							<a href="#fader" class="faq-anchor" aria-label="Link to this question">#</a>
+						</div>
+						<div class="faq-answer">
+							<p>Eltruism enables ElvUI's fading on UnitFrames and ActionBars by default. To disable it
+								manually, go to <strong>ElvUI &rsaquo; ActionBars &rsaquo; Player Bars</strong> and
+								uncheck <strong>Inherit Global Fade</strong> on each bar, and disable the fader under
+								<strong>ElvUI &rsaquo; UnitFrames &rsaquo; (unit) &rsaquo; Fader</strong>.</p>
+							<p>You can also toggle it all at once in <strong>Eltruism &rsaquo; Media &rsaquo;
+									Fader</strong> or with <code>/eltruism fader</code>, then reload.</p>
+						</div>
+						<div class="faq-meta">
+							<span class="menu-path">ElvUI &rsaquo; Eltruism &rsaquo; Media &rsaquo; Fader</span>
+							<code class="cmd-chip">/eltruism fader</code>
+						</div>
+					</article>
+
+					<article id="paging" class="faq-item">
+						<div class="faq-q-row">
+							<h3>How do I make Bar 1 my action paging bar instead of Bar 4?</h3>
+							<a href="#paging" class="faq-anchor" aria-label="Link to this question">#</a>
+						</div>
+						<div class="faq-answer">
+							<p>Swap them in <strong>Eltruism &rsaquo; Media</strong> or run
+								<code>/eltruism paging</code>, then reload your UI.</p>
+							<p>You can also pass a specific bar number using <code>/eltruism paging &lt;1-10&gt;</code>
+								to point action paging to that bar.</p>
+						</div>
+						<div class="faq-meta">
+							<span class="menu-path">ElvUI &rsaquo; Eltruism &rsaquo; Media</span>
+							<code class="cmd-chip">/eltruism paging</code>
+						</div>
+					</article>
+
+					<article id="autoadjust" class="faq-item">
+						<div class="faq-q-row">
+							<h3>My UnitFrames and/or ActionBars keep reverting positions!</h3>
+							<a href="#autoadjust" class="faq-anchor" aria-label="Link to this question">#</a>
+						</div>
+						<div class="faq-answer">
+							<p>If your actionbars or other frames move or reset after a reload, check
+								<strong>ElvUI &rsaquo; Eltruism &rsaquo; Borders</strong> for the <strong>Auto
+									Adjust</strong> option.</p>
+							<p>Auto Adjust is turned on when Borders are enabled so that frames keep proper spacing and
+								borders do not overlap. Disable it to stop automatic repositioning.</p>
+						</div>
+						<div class="faq-meta">
+							<span class="menu-path">ElvUI &rsaquo; Eltruism &rsaquo; Borders &rsaquo; Auto Adjust</span>
+							<code class="cmd-chip">/eltruism autoadjust</code>
+						</div>
+					</article>
+
+					<article id="elvuiskin" class="faq-item">
+						<div class="faq-q-row">
+							<h3>How do I remove the lines/skin texture on all the frames?</h3>
+							<a href="#elvuiskin" class="faq-anchor" aria-label="Link to this question">#</a>
+						</div>
+						<div class="faq-answer">
+							<p>Open <strong>Eltruism &rsaquo; Skins &rsaquo; Addons &rsaquo; ElvUI</strong> to turn off
+								the ElvUI frame skin texture, or adjust its color, transparency, and texture.</p>
+							<p>You can also toggle it directly with <code>/eltruism elvuiskin</code> and reload.</p>
+						</div>
+						<div class="faq-meta">
+							<span class="menu-path">ElvUI &rsaquo; Eltruism &rsaquo; Skins &rsaquo; Addons &rsaquo; ElvUI</span>
+							<code class="cmd-chip">/eltruism elvuiskin</code>
+						</div>
+					</article>
+
+					<article id="weakauras-layout" class="faq-item">
+						<div class="faq-q-row">
+							<h3>How do I disable the WeakAuras-like ActionBar layout?</h3>
+							<a href="#weakauras-layout" class="faq-anchor" aria-label="Link to this question">#</a>
+						</div>
+						<div class="faq-answer">
+							<p>Toggle it in <strong>Eltruism &rsaquo; Media &rsaquo; Move ActionBars and Power to be
+									similar to WeakAuras</strong>, or type <code>/eltruism weakauras</code>.</p>
+						</div>
+						<div class="faq-meta">
+							<span class="menu-path">ElvUI &rsaquo; Eltruism &rsaquo; Media</span>
+							<code class="cmd-chip">/eltruism weakauras</code>
+						</div>
+					</article>
+
+					<article id="datatext-bar" class="faq-item">
+						<div class="faq-q-row">
+							<h3>How do I disable the class color texture at the bottom of the screen?</h3>
+							<a href="#datatext-bar" class="faq-anchor" aria-label="Link to this question">#</a>
+						</div>
+						<div class="faq-answer">
+							<p>That texture is part of the Eltruism DataText panel. Uncheck <strong>Class Color Texture
+									with Eltruism Datatext</strong> under <strong>ElvUI &rsaquo; Eltruism &rsaquo;
+									Misc &rsaquo; DataTexts</strong>.</p>
+						</div>
+						<div class="faq-meta">
+							<span class="menu-path">ElvUI &rsaquo; Eltruism &rsaquo; Misc &rsaquo; DataTexts</span>
+						</div>
+					</article>
+
+					<article id="details-hide" class="faq-item">
+						<div class="faq-q-row">
+							<h3>My Details! or Blizzard Damage Meter window disappears after combat!</h3>
+							<a href="#details-hide" class="faq-anchor" aria-label="Link to this question">#</a>
+						</div>
+						<div class="faq-answer">
+							<p>For <strong>Details!</strong>, check <strong>Eltruism &rsaquo; Skins &rsaquo; Addons
+									&rsaquo; Details &rsaquo; Embed &rsaquo; Hide Out of Combat</strong> (where you can
+								also adjust the delay). If you use AddOnSkins instead, turn off <strong>Out of Combat
+									(Hide)</strong> under <strong>ElvUI &rsaquo; AddOnSkins &rsaquo; Embed
+									Settings</strong>.</p>
+							<p>For <strong>Blizzard's Damage Meter</strong> in Retail and Forever, check
+								<strong>Eltruism &rsaquo; Skins &rsaquo; Damage Meter &rsaquo; Hide Out of
+									Combat</strong>.</p>
+							<p>In any of these embeds you can also <strong>Right Click the Chat Toggle</strong> arrow
+								(<code>[ &gt; ]</code>) at the bottom right to toggle visibility anytime.</p>
+						</div>
+						<div class="faq-meta">
+							<span class="menu-path">ElvUI &rsaquo; Eltruism &rsaquo; Skins &rsaquo; Damage Meter / Details</span>
+							<code class="cmd-chip">/eltruism detailshide</code>
+						</div>
+					</article>
+				</div>
+			</section>
+
+			<!-- Chat, Audio & Combat Text -->
+			<section class="faq-group" data-group="chat" aria-labelledby="group-chat">
+				<div class="faq-group-head">
+					<span class="el-icon" style="--i:10" aria-hidden="true"></span>
+					<h2 id="group-chat">Chat, Audio &amp; Combat Text</h2>
+				</div>
+				<div class="faq-list">
+					<article id="chat-hide" class="faq-item">
+						<div class="faq-q-row">
+							<h3>How do I disable chat hiding?</h3>
+							<a href="#chat-hide" class="faq-anchor" aria-label="Link to this question">#</a>
+						</div>
+						<div class="faq-answer">
+							<p>Check <strong>Eltruism &rsaquo; Chat</strong> to disable Left/Right Mouse Over or
+								Inactivity Fader.</p>
+							<p>If you migrated from an older Shadow &amp; Light setup, also check <strong>ElvUI
+									&rsaquo; Shadow and Light &rsaquo; Chat</strong> and set Hide to
+								<strong>None</strong>.</p>
+						</div>
+						<div class="faq-meta">
+							<span class="menu-path">ElvUI &rsaquo; Eltruism &rsaquo; Chat</span>
+						</div>
+					</article>
+
+					<article id="chat-mouseover" class="faq-item">
+						<div class="faq-q-row">
+							<h3>My chat hides when my mouse leaves it</h3>
+							<a href="#chat-mouseover" class="faq-anchor" aria-label="Link to this question">#</a>
+						</div>
+						<div class="faq-answer">
+							<p>Disable <strong>Left Chat Mouse Over</strong> and/or <strong>Right Chat Mouse
+									Over</strong> in <strong>Eltruism &rsaquo; Chat</strong>, then reload.</p>
+						</div>
+						<div class="faq-meta">
+							<span class="menu-path">ElvUI &rsaquo; Eltruism &rsaquo; Chat</span>
+						</div>
+					</article>
+
+					<article id="chat-fader" class="faq-item">
+						<div class="faq-q-row">
+							<h3>My chat hides after a few seconds</h3>
+							<a href="#chat-fader" class="faq-anchor" aria-label="Link to this question">#</a>
+						</div>
+						<div class="faq-answer">
+							<p>Disable <strong>Left Inactivity Fader</strong> and/or <strong>Right Inactivity
+									Fader</strong> in <strong>Eltruism &rsaquo; Chat</strong>, then reload.</p>
+						</div>
+						<div class="faq-meta">
+							<span class="menu-path">ElvUI &rsaquo; Eltruism &rsaquo; Chat</span>
+						</div>
+					</article>
+
+					<article id="chat-icons" class="faq-item">
+						<div class="faq-q-row">
+							<h3>After the chat fades I still see some icons</h3>
+							<a href="#chat-icons" class="faq-anchor" aria-label="Link to this question">#</a>
+						</div>
+						<div class="faq-answer">
+							<p>This is a long-standing Blizzard bug with how chat textures fade out.</p>
+						</div>
+					</article>
+
+					<article id="afk-music" class="faq-item">
+						<div class="faq-q-row">
+							<h3>Music keeps playing when AFK</h3>
+							<a href="#afk-music" class="faq-anchor" aria-label="Link to this question">#</a>
+						</div>
+						<div class="faq-answer">
+							<p>Disable AFK music in <strong>Eltruism &rsaquo; AFK</strong> to stop the music from
+								playing when you go AFK.</p>
+						</div>
+						<div class="faq-meta">
+							<span class="menu-path">ElvUI &rsaquo; Eltruism &rsaquo; AFK</span>
+						</div>
+					</article>
+
+					<article id="combat-text" class="faq-item">
+						<div class="faq-q-row">
+							<h3>How can I get Blizzard's floating Mana/Energy/Rage/Combat text back?</h3>
+							<a href="#combat-text" class="faq-anchor" aria-label="Link to this question">#</a>
+						</div>
+						<div class="faq-answer">
+							<p>Go to <strong>ElvUI &rsaquo; Eltruism &rsaquo; CVars &rsaquo; Combat Text</strong>,
+								uncheck <strong>Disable Combat Text</strong>, check <strong>Enable Resource
+									Gains</strong> (or click <strong>Restore All Blizzard Combat Text</strong>), then
+								reload.</p>
+						</div>
+						<div class="faq-meta">
+							<span class="menu-path">ElvUI &rsaquo; Eltruism &rsaquo; CVars &rsaquo; Combat Text</span>
+						</div>
+					</article>
+
+					<article id="missing-fct" class="faq-item">
+						<div class="faq-q-row">
+							<h3>Where is my floating combat text?</h3>
+							<a href="#missing-fct" class="faq-anchor" aria-label="Link to this question">#</a>
+						</div>
+						<div class="faq-answer">
+							<p>If you installed NameplateSCT or ElvUI FCT and later removed it, Blizzard's floating
+								combat text may still be turned off.</p>
+							<p>Use <strong>Eltruism &rsaquo; CVars &rsaquo; Combat Text &rsaquo; Restore All Blizzard
+									Combat Text</strong> and reload to bring it back.</p>
+						</div>
+						<div class="faq-meta">
+							<span class="menu-path">ElvUI &rsaquo; Eltruism &rsaquo; CVars &rsaquo; Combat Text</span>
+						</div>
+					</article>
+
+					<article id="loot-rolls" class="faq-item">
+						<div class="faq-q-row">
+							<h3>My Loot Rolls are missing!</h3>
+							<a href="#loot-rolls" class="faq-anchor" aria-label="Link to this question">#</a>
+						</div>
+						<div class="faq-answer">
+							<p><strong>Hide Alert Frame</strong> is enabled. Turn it off to restore the Alert Frame and
+								Loot Rolls, then reload.</p>
+						</div>
+						<div class="faq-meta">
+							<span class="menu-path">ElvUI &rsaquo; Eltruism &rsaquo; Skins &rsaquo; Blizzard Frames</span>
+						</div>
+					</article>
+				</div>
+			</section>
+
+			<!-- Setup, Modes & Performance -->
+			<section class="faq-group" data-group="setup" aria-labelledby="group-setup">
+				<div class="faq-group-head">
+					<span class="el-icon" style="--i:11" aria-hidden="true"></span>
+					<h2 id="group-setup">Setup, Modes &amp; Performance</h2>
+				</div>
+				<div class="faq-list">
+					<article id="newchar" class="faq-item">
+						<div class="faq-q-row">
+							<h3>How do I set up a new character or alt?</h3>
+							<a href="#newchar" class="faq-anchor" aria-label="Link to this question">#</a>
+						</div>
+						<div class="faq-answer">
+							<p>Either run the Eltruism installer (<code>/eltruism setup</code> or <strong>Eltruism
+									&rsaquo; Installer</strong>), or select/import your existing profile first and then
+								run <code>/eltruism newchar</code>.</p>
+							<p><code>/eltruism newchar</code> runs Chat Setup, applies Eltruism CVars, and imports the
+								Edit Mode layout on that character.</p>
+						</div>
+						<div class="faq-meta">
+							<span class="menu-path">ElvUI &rsaquo; Eltruism &rsaquo; Installer</span>
+							<code class="cmd-chip">/eltruism newchar</code>
+						</div>
+					</article>
+
+					<article id="update" class="faq-item">
+						<div class="faq-q-row">
+							<h3>How do I update or reset Eltruism settings after an addon update?</h3>
+							<a href="#update" class="faq-anchor" aria-label="Link to this question">#</a>
+						</div>
+						<div class="faq-answer">
+							<p>Reset or update settings to Eltreum's defaults from <strong>Eltruism &rsaquo;
+									Installer</strong> or by typing <code>/eltruism update</code>.</p>
+							<p>To apply updates automatically when a new version of Eltruism is installed, toggle Auto
+								Update with <code>/eltruism autoupdate</code>.</p>
+						</div>
+						<div class="faq-meta">
+							<span class="menu-path">ElvUI &rsaquo; Eltruism &rsaquo; Installer</span>
+							<code class="cmd-chip">/eltruism update</code>
+						</div>
+					</article>
+
+					<article id="modes" class="faq-item">
+						<div class="faq-q-row">
+							<h3>How do I switch between Dark, Light, Gradient, Transparent, or Chat modes?</h3>
+							<a href="#modes" class="faq-anchor" aria-label="Link to this question">#</a>
+						</div>
+						<div class="faq-answer">
+							<p>You can customize them under <strong>UnitFrames</strong>, <strong>Gradient</strong>,
+								<strong>Media</strong>, and <strong>Chat</strong>, or switch quickly with slash
+								commands:</p>
+							<p><code>/eltruism color</code> — Dark / Light UnitFrames<br>
+								<code>/eltruism gradient</code> — Gradient mode<br>
+								<code>/eltruism transparent</code> — Transparent UnitFrame health<br>
+								<code>/eltruism background</code> — Grey / Black ElvUI backgrounds<br>
+								<code>/eltruism chat</code> — Dark / Transparent chat panels</p>
+						</div>
+						<div class="faq-meta">
+							<span class="menu-path">ElvUI &rsaquo; Eltruism &rsaquo; UnitFrames / Gradient / Chat</span>
+							<code class="cmd-chip">/eltruism color</code>
+						</div>
+					</article>
+
+					<article id="performance" class="faq-item">
+						<div class="faq-q-row">
+							<h3>How can I improve performance and FPS with Eltruism?</h3>
+							<a href="#performance" class="faq-anchor" aria-label="Link to this question">#</a>
+						</div>
+						<div class="faq-answer">
+							<p><code>/eltruism performance</code> — Disables demanding ElvUI/Eltruism features and
+								applies performance CVars<br>
+								<code>/eltruism performancecvars</code> — Applies performance-oriented game CVars
+								only<br>
+								<code>/eltruism encountercheck</code> — Toggles Encounter Check to turn off some effects
+								during boss fights<br>
+								<code>/eltruism togglemodels</code> — Toggles 3D portrait and frame models on or off</p>
+						</div>
+						<div class="faq-meta">
+							<span class="menu-path">ElvUI &rsaquo; Eltruism &rsaquo; Help</span>
+							<code class="cmd-chip">/eltruism performance</code>
+						</div>
+					</article>
+				</div>
+			</section>
+
+			<!-- Commands, Anchors & Troubleshooting -->
+			<section class="faq-group" data-group="commands" aria-labelledby="group-commands">
+				<div class="faq-group-head">
+					<span class="el-icon" style="--i:13" aria-hidden="true"></span>
+					<h2 id="group-commands">Commands, Anchors &amp; Troubleshooting</h2>
+				</div>
+				<div class="faq-list">
+					<article id="commands" class="faq-item">
+						<div class="faq-q-row">
+							<h3>What slash commands does Eltruism have?</h3>
+							<a href="#commands" class="faq-anchor" aria-label="Link to this question">#</a>
+						</div>
+						<div class="faq-answer">
+							<p>Type <code>/eltruism help</code> in chat to print the full list of commands available
+								for your game version. Common commands include <code>/eltruism</code> (options),
+								<code>/eltruism setup</code> (installer), <code>/eltruism fader</code>,
+								<code>/eltruism paging &lt;1-10&gt;</code>, <code>/eltruism newchar</code>, and
+								<code>/eltruism holdtocast</code> (Retail &amp; Forever).</p>
+						</div>
+						<div class="faq-meta">
+							<span class="menu-path">In-Game Chat</span>
+							<code class="cmd-chip">/eltruism help</code>
+						</div>
+					</article>
+
+					<article id="way-keys" class="faq-item">
+						<div class="faq-q-row">
+							<h3>How do <code>/way</code> and <code>!key</code> commands work?</h3>
+							<a href="#way-keys" class="faq-anchor" aria-label="Link to this question">#</a>
+						</div>
+						<div class="faq-answer">
+							<p><strong>Waypoints (Retail &amp; Forever):</strong> Use <code>/way &lt;x&gt; &lt;y&gt; [title]</code>
+								or <code>/waypoint</code> to set a map pin. If TomTom is loaded, commands automatically
+								move to <code>/eway</code> and <code>/ewaypoint</code> to avoid conflicts.</p>
+							<p><strong>Keystones (Retail):</strong> Type <code>!key</code> or <code>!keys</code> in
+								guild or party chat to link your keystone. Opening the Mythic+ pedestal also slots your
+								keystone automatically.</p>
+						</div>
+						<div class="faq-meta">
+							<span class="menu-path">ElvUI &rsaquo; Eltruism &rsaquo; Maps / Chat</span>
+							<code class="cmd-chip">/way 45.2 61.8 Boss</code>
+						</div>
+					</article>
+
+					<article id="utility-commands" class="faq-item">
+						<div class="faq-q-row">
+							<h3>What other utility and testing commands does Eltruism have?</h3>
+							<a href="#utility-commands" class="faq-anchor" aria-label="Link to this question">#</a>
+						</div>
+						<div class="faq-answer">
+							<p><code>/eltruism modeldebug</code> — Prints your target's 3D portrait model ID (for custom
+								models in <strong>UnitFrames &rsaquo; Models</strong>)<br>
+								<code>/eltruism universalborders</code> — Toggles test mode to add borders everywhere<br>
+								<code>/eltruism universalshadows</code> — Toggles test mode to add shadows everywhere<br>
+								<code>/eltruism loot</code> — Demonstrates Eltruism LootText<br>
+								<code>/eltruism screenshotcomparison</code> — Captures sequential screenshots at
+								multiple resolutions</p>
+						</div>
+					</article>
+
+					<article id="wa-anchors" class="faq-item">
+						<div class="faq-q-row">
+							<h3>How do I use WeakAuras anchors in Classic?</h3>
+							<a href="#wa-anchors" class="faq-anchor" aria-label="Link to this question">#</a>
+						</div>
+						<div class="faq-answer">
+							<p>In Classic versions, open WeakAuras and select your Group options. Under
+								<strong>Position Settings &rsaquo; Anchored To &rsaquo; Select Frame</strong>, enter
+								either <code>EltruismWA</code> or <code>EltruismConsumablesWA</code>.</p>
+							<p>You may need to reset the WeakAura group's X and Y offsets to <code>0</code> so it lines
+								up cleanly with the ElvUI mover.</p>
+						</div>
+						<div class="faq-meta">
+							<span class="menu-path">ElvUI &rsaquo; Eltruism &rsaquo; WeakAuras</span>
+							<code class="cmd-chip">EltruismWA</code>
+						</div>
+					</article>
+
+					<article id="debug" class="faq-item">
+						<div class="faq-q-row">
+							<h3>How do I report a bug or test for addon conflicts?</h3>
+							<a href="#debug" class="faq-anchor" aria-label="Link to this question">#</a>
+						</div>
+						<div class="faq-answer">
+							<p>Run <code>/eltruismdebug on</code> to temporarily disable third-party addons and enable
+								Lua script errors. Once you finish testing, run <code>/eltruismdebug off</code> to
+								restore your addons.</p>
+							<p>Report bugs on <a href="https://github.com/eltreum0/eltruism/issues" target="_blank"
+									rel="noopener noreferrer" class="step-link">GitHub Issues ↗</a> or join the
+								<a href="https://discord.gg/rBXNxUY6pk" target="_blank" rel="noopener noreferrer"
+									class="step-link">Discord server ↗</a> (English) for help.</p>
+						</div>
+						<div class="faq-meta">
+							<span class="menu-path">ElvUI &rsaquo; Eltruism &rsaquo; Support</span>
+							<code class="cmd-chip">/eltruismdebug on</code>
+						</div>
+					</article>
+				</div>
+			</section>
+		</div>
+
+		<footer class="site-footer">
+			<div class="footer-thanks">
+				<p class="feature-text">Need more help? Ask in the <a href="https://discord.gg/rBXNxUY6pk"
+						target="_blank" rel="noopener noreferrer" class="step-link">Eltruism Discord</a> or return to
+					the <a href="../index.html" class="step-link">main page</a>.</p>
+			</div>
+			<hr class="separator" aria-hidden="true">
+			<div class="footer-links">
+				<a href="../index.html">Home</a>
+				<a href="https://discord.gg/rBXNxUY6pk" target="_blank" rel="noopener noreferrer">Discord</a>
+				<a href="https://github.com/eltreum0/eltruism" target="_blank" rel="noopener noreferrer">GitHub</a>
+				<a href="https://github.com/eltreum0/eltruism/blob/main/Changelog.md" target="_blank"
+					rel="noopener noreferrer">Changelog</a>
+				<a href="https://www.curseforge.com/wow/addons/elvui-eltruism" target="_blank"
+					rel="noopener noreferrer">CurseForge</a>
+				<a href="https://addons.wago.io/addons/elvui-eltruism" target="_blank"
+					rel="noopener noreferrer">Wago.io</a>
+				<a href="https://www.patreon.com/eltreum" target="_blank" rel="noopener noreferrer">Patreon</a>
+			</div>
+			<p class="footer-copy">
+				&copy; 2027 Eltreum. World of Warcraft is a registered trademark of Blizzard Entertainment.
+			</p>
+		</footer>
+	</main>
+</body>
+
+</html>
